@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>გვერდი ვერ მოიძებნა | რესტორანი სტეპი</title>
+    <!-- fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&display=swap"
+      rel="stylesheet" />
+    <!-- styles -->
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <script src="./scripts/main.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="./index.html" class="logo">🥟 სტეპი</a>
+
+        <!-- ჩანს მხოლოდ ≤768px-ზე -->
+        <button class="burger" type="button" aria-label="მენიუ">☰</button>
+
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="./index.html">მთავარი</a></li>
+            <li><a href="./pages/menu.html">მენიუ</a></li>
+            <li><a href="./pages/contact.html">კონტაქტი</a></li>
+            <li><a href="./pages/cart.html">🛒 კალათა</a></li>
+            <li><a href="./pages/signin.html">შესვლა</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container not-found">
+      <div class="error-code" aria-hidden="true">
+        <span class="digit">4</span>
+        <div class="plate">
+          <div class="steam"><span></span><span></span><span></span></div>
+          <span class="dish">🥟</span>
+        </div>
+        <span class="digit">4</span>
+      </div>
+
+      <h1>ეს კერძი მენიუში არ გვაქვს</h1>
+      <p>როგორც ჩანს, მზარეულმა ეს გვერდი შეჭამა. სამაგიეროდ მთავარ გვერდზე ბევრი გემრიელი რამ გელოდება.</p>
+      <a href="./index.html" class="btn">მთავარზე დაბრუნება</a>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-col">
+          <a href="./index.html" class="logo">🥟 სტეპი</a>
+          <p>ქართული სამზარეულო თბილისის ცენტრში</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>გვერდები</h3>
+          <ul>
+            <li><a href="./index.html">მთავარი</a></li>
+            <li><a href="./pages/menu.html">მენიუ</a></li>
+            <li><a href="./pages/contact.html">კონტაქტი</a></li>
+            <li><a href="./pages/cart.html">კალათა</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>კონტაქტი</h3>
+          <p>📍 თბილისი, რუსთაველის გამზ. 1</p>
+          <p>📞 +995 555 12 34 56</p>
+          <p>🕒 ყოველდღე 11:00 – 23:00</p>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 რესტორანი სტეპი</p>
+    </footer>
+  </body>
+</html>
